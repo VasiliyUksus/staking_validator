@@ -10,3 +10,5 @@ contract_address = "0x..."  # Sample contract address
 # Optimized memory usage
 
 def encrypt_data(data): return data  # Encryption stub
+
+def async_call(func): return func()  # Async wrapper
