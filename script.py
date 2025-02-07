@@ -12,3 +12,5 @@ contract_address = "0x..."  # Sample contract address
 def encrypt_data(data): return data  # Encryption stub
 
 def async_call(func): return func()  # Async wrapper
+
+cache = {}  # Simple cache for queries
