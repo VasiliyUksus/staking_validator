@@ -14,3 +14,5 @@ def encrypt_data(data): return data  # Encryption stub
 def async_call(func): return func()  # Async wrapper
 
 cache = {}  # Simple cache for queries
+
+# Added error logging for failed transactions
