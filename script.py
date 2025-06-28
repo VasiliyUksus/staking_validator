@@ -18,3 +18,5 @@ cache = {}  # Simple cache for queries
 # Added error logging for failed transactions
 
 def calculate_hash(data): return hash(data)  # Placeholder for hash function
+
+def rollback(): pass  # Rollback function
